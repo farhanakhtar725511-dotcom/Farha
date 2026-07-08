@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+body{margin:0;font-family:Arial;background:#ffc0cb;display:flex;justify-content:center;align-items:center;height:100vh}.page{display:none;text-align:center;padding:20px}.show{display:block}button{padding:10px 20px}#env,#gift{font-size:80px;cursor:pointer}
+</style></head><body>
+<div id=p1 class="page show"><h1>A Special Surprise For You</h1><button onclick="s(2)">Next</button></div>
+<div id=p2 class=page><h1>A Message For My Heart</h1><div id=env onclick="o()">💌</div><div id=m style="display:none"><h2>Happy Birthday Aliya 🎉</h2><p>May your smile always shine. Stay happy and keep achieving your dreams.</p><p><i>Gulab ki tarah mehakti raho, har din muskurati raho, zindagi ke har mod par khushiyan hi khushiyan paati raho. Happy Birthday!</i></p><button onclick="s(3)">Next</button></div></div>
+<div id=p3 class=page><h1>Your Gift</h1><div id=gift onclick="g()">🎁</div><div id=x style="display:none"><h2>Gift chahiye toh party dena padega madam 😄</h2><div style="font-size:100px">🌹💐🌹</div></div></div>
+<script>function s(n){document.querySelectorAll('.page').forEach(e=>e.classList.remove('show'));document.getElementById('p'+n).classList.add('show')}function o(){m.style.display='block'}function g(){x.style.display='block'}</script>
+</body></html>
